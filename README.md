@@ -3,7 +3,7 @@
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/pizza2d1)
 [![Proton](https://shields.io/badge/Proton%20Mail-%236d4aff.svg?&logo=proton&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=pizza2d1@proton.me)
 [![Proton](https://shields.io/badge/Gmail-%23fa5e55.svg?&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=yyou9481138@gmail.com)
-[![a](https://img.shields.io/website?down_color=red&down_message=offline&style=plastic&up_color=green&up_message=up&label=Portfolio%20Site&url=https%3A%2F%2Fhappylizard.me)](https://pizza2d1.github.io)
+[![a](https://img.shields.io/website?down_color=red&down_message=offline&style=plastic&up_color=green&up_message=up&label=Portfolio%20Site&url=https%3A%2F%2Fwww.happylizard.me)](https://www.happylizard.me)
 
 My name is Nathan / Pizza :pizza:
 
@@ -34,7 +34,7 @@ I hope you find some of my projects interesting as I try to make them as user-fr
 [![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://docs.oracle.com/en/java/)
 [![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)](https://nvchad.com)
 [![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md)
-[![Rss](https://img.shields.io/badge/rss-F88900?style=for-the-badge&logo=rss&logoColor=white)](https://pizza2d1.duckdns.org/rss/)
+[![Rss](https://img.shields.io/badge/rss-F88900?style=for-the-badge&logo=rss&logoColor=white)](https://www.happylizard.me/rss/index.xml)
 <!--
 **Pizza2d1/Pizza2d1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
