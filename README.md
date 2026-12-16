@@ -5,7 +5,7 @@
 [![Proton](https://shields.io/badge/Gmail-%23fa5e55.svg?&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=yyou9481138@gmail.com)
 [![a](https://img.shields.io/badge/Mailcow%20Email-AAAA20)](mailto:pizza2d1@pizza2d1.com)
 [![a](https://img.shields.io/website?down_color=red&down_message=offline&style=plastic&up_color=green&up_message=up&label=Portfolio%20Site&url=https%3A%2F%2Fwww.happylizard.me)](https://www.happylizard.me)
-<a href="https://stats.uptimerobot.com/QSM3015Lxz?utm_source=status_badge&utm_medium=referral" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="https://badge.uptimerobot.com/sla/f3bd9a43e5b3f8fe7edf442dade8722b.svg?theme=dark"><img src="https://badge.uptimerobot.com/sla/f3bd9a43e5b3f8fe7edf442dade8722b.svg?theme=light" alt="Uptime SLA"></picture></a>
+<!-- <a href="https://stats.uptimerobot.com/QSM3015Lxz?utm_source=status_badge&utm_medium=referral" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="https://badge.uptimerobot.com/sla/f3bd9a43e5b3f8fe7edf442dade8722b.svg?theme=dark"><img src="https://badge.uptimerobot.com/sla/f3bd9a43e5b3f8fe7edf442dade8722b.svg?theme=light" alt="Uptime SLA"></picture></a> -->
 
 My name is Nathan / Pizza :pizza:
 
